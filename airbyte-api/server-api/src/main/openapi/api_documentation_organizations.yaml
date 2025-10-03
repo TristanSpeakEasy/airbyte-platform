@@ -2235,7 +2235,6 @@ components:
               description: "The Client Secret of your Drift developer application."
               title: "Client Secret"
               type: "string"
-      title: null
     snapchat-marketing:
       properties:
         client_id:
@@ -2250,7 +2249,6 @@ components:
           order: 1
           title: "Client Secret"
           type: "string"
-      title: null
     gitlab:
       properties:
         credentials:
@@ -2328,7 +2326,6 @@ components:
               description: "Client Secret"
               title: "Client Secret"
               type: "string"
-      title: null
     linkedin-ads:
       properties:
         credentials:
@@ -2416,7 +2413,6 @@ components:
               airbyte_secret: true
               description: "The Client Secret the Typeform developer application."
               type: "string"
-      title: null
     facebook-pages:
       title: "Facebook Pages Spec"
     surveymonkey:
@@ -2435,7 +2431,6 @@ components:
               order: 2
               title: "Client Secret"
               type: "string"
-      title: null
     amazon-ads:
       properties:
         client_id:
@@ -2535,7 +2530,6 @@ components:
               type: "string"
       title: "Config"
     trello:
-      title: null
     sharepoint-enterprise:
       properties:
         credentials:
@@ -2786,7 +2780,6 @@ components:
               type: "string"
       title: "Google Analytics (Data API) Spec"
     intercom:
-      title: null
     facebook-marketing:
       properties:
         credentials:
@@ -2866,7 +2859,6 @@ components:
               description: "The client secret of the Airtable developer application."
               title: "Client Secret"
               type: "string"
-      title: null
 
     OAuthCredentialsConfiguration:
       description: The values required to configure the source.
